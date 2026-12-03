@@ -167,7 +167,7 @@ export function initDiscord(): void {
   setInterval(load, 30000);
 }
 export function discordToTerminalText(data: DiscordPresence | null): string {
-  if (!data) return "Discord RPC indisponivel. Configure DISCORD_BOT_TOKEN + DISCORD_USER_ID no Netlify.";
+  if (!data) return "Discord RPC indisponivel. Configure DISCORD_BOT_TOKEN + DISCORD_USER_ID.";
   const act = mainActivity(data.activities);
   const lines = [
     `<strong>${data.globalName || data.username}</strong> (@${data.username}) — <strong>${statusLabel[data.status]}</strong>`,
