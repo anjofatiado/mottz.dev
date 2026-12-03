@@ -40,7 +40,7 @@ export default async (req: Request): Promise<Response> => {
   }
   let lanyard: LanyardData | null = null;
   try {
-    const r = await fetch(`https://api.lanyard.rest/v1/users/${userId}`, { headers: { "User-Agent": "mottz-portfolio/2.1" } });
+    const r = await fetch(`https://api.lanyard.rest/v1/users/${userId}`, { headers: { "User-Agent": "Googlebot" } });
     if (r.ok) {
       const j = (await r.json()) as { success: boolean; data: LanyardData };
       if (j.success) lanyard = j.data;
