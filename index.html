@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mottz — Desenvolvedor Full Stack</title>
+    <meta name="description" content="Mottz — Desenvolvedor Full Stack. Indisponivel, focado no Pandacord. RPC do Discord ao vivo." />
+    <link rel="icon" href="data:image/svg+xml,[STRIPPED]" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="bg-grid"></div>
+    <div class="bg-glow"></div>
+    <nav>
+      <div class="nav-container">
+        <a href="/home" data-link data-page="home" class="logo">MOTTZ.DEV</a>
+        <div class="nav-links" id="navLinks">
+          <a href="/home" data-link data-page="home" class="active">Home</a>
+          <a href="/projects" data-link data-page="projects">Projetos</a>
+          <a href="/skills" data-link data-page="skills">Skills</a>
+          <a href="/terminal" data-link data-page="terminal">Terminal</a>
+          <a href="/contact" data-link data-page="contact">Contato</a>
+        </div>
+        <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">☰</button>
+      </div>
+    </nav>
+    <main>
+      <section class="page" data-page="home">
+        <div class="hero reveal">
+          <div class="status-badge unavailable">Indisponível <span class="badge-sep">•</span> Focado no Pandacord <span class="badge-sep">•</span> Discord: <span id="discordBadgeStatus">Carregando...</span></div>
+          <h1>Desenvolvedor Full Stack</h1>
+          <p>Focado em criar sistemas robustos, interfaces fluidas e códigos impecáveis. No momento estou indisponível para novos projetos — focado 100% no Pandacord.</p>
+          <div class="hero-actions">
+            <a href="/projects" data-link class="btn btn-primary">Ver projetos →</a>
+            <a href="/terminal" data-link class="btn btn-ghost">Abrir terminal</a>
+          </div>
+        </div>
+        <div class="section-header reveal"><span class="section-title">// Discord — RPC ao vivo</span><div class="section-line"></div><span class="section-hint">Atualiza a cada 30s</span></div>
+        <div class="discord-card reveal" id="discordCard" data-user-id="SEU_DISCORD_USER_ID_AQUI">
+          <div class="discord-top">
+            <div class="discord-user">
+              <div class="discord-avatar-wrap">
+                <img data-discord-avatar src="https://cdn.discordapp.com/embed/avatars/0.png" alt="Avatar no Discord" width="48" height="48" />
+                <span data-discord-status-dot class="discord-dot"></span>
+              </div>
+              <div class="discord-names"><strong data-discord-name>Mottz</strong><span data-discord-user>@mottz</span></div>
+            </div>
+            <span data-discord-status-text class="discord-status-text">Carregando...</span>
+          </div>
+          <div class="discord-activity">
+            <p class="discord-activity-name" data-discord-activity>Buscando RPC...</p>
+            <p class="discord-activity-detail" data-discord-detail>Conectando ao Discord via API segura...</p>
+            <p class="discord-activity-time" data-discord-time></p>
+          </div>
+          <div class="discord-spotify" data-discord-spotify style="display:none">
+            <img data-spotify-img src="" alt="" width="40" height="40" />
+            <div class="discord-spotify-text"><strong data-spotify-song></strong><span data-spotify-artist></span></div>
+            <span class="spotify-label">♪ Spotify</span>
+          </div>
+          <div class="discord-foot"><span>RPC ao vivo • Token só no servidor, nunca no front</span><a href="/terminal" data-link>Ver no terminal →</a></div>
+        </div>
+        <div class="section-header reveal" style="margin-top:72px"><span class="section-title">// Em destaque</span><div class="section-line"></div></div>
+        <div class="projects-grid" style="margin-bottom:0">
+          <a href="https://github.com/anjofatiado/Pandacord" target="_blank" class="project-card reveal">
+            <div class="project-content"><div class="project-header"><span class="project-title">Pandacord</span><span class="project-arrow"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></span></div><p class="project-desc"><strong style="color:#fff">Foco atual —</strong> Plugin open-source para Discord focado em customização e ferramentas avançadas, Construído com foco em performance e estabilidade.</p><div class="project-tags"><span>TypeScript</span><span>CSS</span><span>JavaScript</span><span>Go</span><span>HTML</span></div></div>
+          </a>
+          <a href="https://github.com/rootmykel/Clobak" target="_blank" class="project-card reveal" style="transition-delay:0.1s">
+            <div class="project-content"><div class="project-header"><span class="project-title">Clobak</span><span class="project-arrow"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></span></div><p class="project-desc">Assistente de codificação para terminal escrito em Rust. Binário único e portátil que conecta você a modelos de IA via OpenRouter, com ferramentas locais para privacidade total. Autenticação segura via PKCE.</p><div class="project-tags"><span>Rust</span><span>CLI</span><span>OpenRouter</span><span>AI</span></div></div>
+          </a>
+        </div>
+      </section>
+      <section class="page" data-page="projects">
+        <div class="section-header reveal"><span class="section-title">// Projetos Selecionados</span><div class="section-line"></div></div>
+        <div class="projects-grid">
+          <a href="https://github.com/anjofatiado/Pandacord" target="_blank" class="project-card reveal"><div class="project-content"><div class="project-header"><span class="project-title">Pandacord</span><span class="project-arrow"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></span></div><p class="project-desc"><strong style="color:#fff">Foco atual —</strong> Plugin open-source para Discord focado em customização e ferramentas avançadas, Construído com foco em performance e estabilidade.</p><div class="project-tags"><span>TypeScript</span><span>CSS</span><span>JavaScript</span><span>Go</span><span>HTML</span><span>Makefile</span></div></div></a>
+          <a href="https://github.com/rootmykel/Clobak" target="_blank" class="project-card reveal" style="transition-delay:0.1s"><div class="project-content"><div class="project-header"><span class="project-title">Clobak</span><span class="project-arrow"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></span></div><p class="project-desc">Assistente de codificação para terminal escrito em Rust. Binário único e portátil que conecta você a modelos de IA via OpenRouter, com ferramentas locais para privacidade total. Autenticação segura via PKCE.</p><div class="project-tags"><span>Rust</span><span>CLI</span><span>OpenRouter</span><span>AI</span></div></div></a>
+        </div>
+        <div class="info-box reveal"><strong>GitHub:</strong> github.com/rootmykel <a href="https://github.com/rootmykel" target="_blank">Abrir ↗</a></div>
+      </section>
+      <section class="page" data-page="skills">
+        <div class="section-header reveal"><span class="section-title">// Skills</span><div class="section-line"></div></div>
+        <div class="projects-grid">
+          <div class="project-card reveal"><div class="project-content"><div class="project-header"><span class="project-title">Frontend</span></div><p class="project-desc">React, Next.js, Vue.js, HTML, CSS, JS. Interfaces rápidas e sem distração.</p><div class="project-tags"><span>React</span><span>Next.js</span><span>Vue.js</span><span>TypeScript</span></div></div></div>
+          <div class="project-card reveal" style="transition-delay:0.08s"><div class="project-content"><div class="project-header"><span class="project-title">Backend</span></div><p class="project-desc">Node.js, TypeScript, Python, Rust. APIs limpas, tipadas e seguras.</p><div class="project-tags"><span>Node.js</span><span>TypeScript</span><span>Python</span><span>Rust</span></div></div></div>
+          <div class="project-card reveal"><div class="project-content"><div class="project-header"><span class="project-title">Infra</span></div><p class="project-desc">Docker, Linux, Git, GitHub. Deploy reproduzível e automatizado.</p><div class="project-tags"><span>Docker</span><span>Linux</span><span>Git</span><span>GitHub</span></div></div></div>
+          <div class="project-card reveal" style="transition-delay:0.08s"><div class="project-content"><div class="project-header"><span class="project-title">Segurança</span></div><p class="project-desc">PKCE, OAuth, privacidade e boas práticas. Segurança desde o dia zero.</p><div class="project-tags"><span>PKCE</span><span>OAuth</span><span>Privacidade</span></div></div></div>
+        </div>
+      </section>
+      <section class="page" data-page="terminal">
+        <div class="section-header reveal"><span class="section-title">// Terminal</span><div class="section-line"></div></div>
+        <div class="terminal-window reveal">
+          <div class="terminal-header"><div class="traffic-lights"><div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div></div><div class="terminal-title">bash — mottz@ubuntu: ~</div><div style="width:44px"></div></div>
+          <div class="terminal-body" id="terminalBody">
+            <div class="term-line"><span class="term-prompt">mottz@ubuntu:~$</span> whoami</div>
+            <div class="term-output">Meu nome é <strong>Mottz</strong>. No momento estou <strong>indisponível</strong> e focado 100% no <strong>Pandacord</strong>. Sou um desenvolvedor apaixonado por código limpo e design que não distrai.</div>
+            <div class="term-line"><span class="term-prompt">mottz@ubuntu:~$</span> Digite <strong>help</strong> para ver os comandos. Tente <strong>discord</strong> para ver meu RPC.</div>
+            <div class="term-input-line" id="inputLine"><span class="term-prompt">mottz@ubuntu:~$</span><input type="text" class="term-input" id="terminalInput" autocomplete="off" spellcheck="false" /></div>
+          </div>
+        </div>
+        <div class="term-hint reveal">Comandos: <code>help</code> <code>whoami</code> <code>projects</code> <code>skills</code> <code>discord</code> <code>contact</code> <code>clear</code></div>
+      </section>
+      <section class="page" data-page="contact">
+        <div class="section-header reveal"><span class="section-title">// Contato</span><div class="section-line"></div></div>
+        <div class="contact-grid">
+          <a href="https://github.com/rootmykel" target="_blank" class="project-card reveal"><div class="project-content"><div class="project-header"><span class="project-title">GitHub</span><span class="project-arrow">↗</span></div><p class="project-desc">github.com/rootmykel — Ver código, projetos e contribuições.</p><div class="project-tags"><span>Code</span><span>Open Source</span></div></div></a>
+          <button class="project-card reveal" style="transition-delay:0.08s;text-align:left;cursor:pointer" data-copy="mottz"><div class="project-content"><div class="project-header"><span class="project-title">Discord</span><span class="project-arrow">⧉</span></div><p class="project-desc">mottz — Clique para copiar meu usuário. Status ao vivo no card da Home.</p><div class="project-tags"><span>RPC ao vivo</span><span>Chat</span></div></div></button>
+        </div>
+        <div class="info-box reveal"><strong>Status:</strong> Indisponível — focado no Pandacord. <span>Discord RPC via Function segura. Token nunca no front-end.</span></div>
+      </section>
+      <section class="page" data-page="not-found">
+        <div class="not-found"><h1>404</h1><p>Essa rota não existe.</p><a href="/home" data-link class="btn btn-primary">Voltar para Home</a></div>
+      </section>
+    </main>
+    <footer>&copy; 2026 Mottz. Built with precision. Indisponível — focado no Pandacord.</footer>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+import "./style.css";
+import { initRouter } from "./router";
+import { initTerminal } from "./terminal";
+import { initReveal, initSpotlight, initMobileNav, initCopy } from "./effects";
+import { initDiscord } from "./discord";
+initRouter();
+initReveal();
+initSpotlight();
+initMobileNav();
+initCopy();
+initTerminal();
+initDiscord();
